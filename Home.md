@@ -1,1 +1,1 @@
-Welcome to the automatic-happiness wiki!
+``Welcome to the automatic-happiness wiki!
